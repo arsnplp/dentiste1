@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "apres-extraction-dentaire-consignes",
+    "date": "2027-01-01",
+    "cat": "Chirurgie",
+    "titre": "Après une extraction : les consignes qui évitent les complications",
+    "title": "Extraction dentaire : que faire après ? | Lumi, Vitrolles",
+    "description": "Après une extraction dentaire, les 48 premières heures comptent : les consignes pour bien cicatriser. Un doute ? Appelez le Cabinet Dentaire Lumi, à Vitrolles.",
+    "resume": "Alvéolite, saignement prolongé, œdème : la plupart des complications post-opératoires s'évitent avec quelques règles simples les 48 premières heures.",
+    "intro": "Une dent vient d'être retirée et l'anesthésie se dissipe. La question est toujours la même : que faire, et que ne pas faire, pour que la gencive cicatrise sans souci ? La réponse tient en peu de règles, et elles comptent surtout pendant les 48 premières heures. Au Cabinet Dentaire Lumi, à Vitrolles, des consignes écrites vous sont remises après chaque <a href=\"/soins/extraction-dentaire.html\">extraction dentaire</a>. Cet article explique les consignes habituelles après une extraction. Il ne remplace pas celles qui vous ont été remises.",
+    "parties": [
+      {
+        "h": "La première heure : laisser le caillot se former",
+        "p": [
+          "Après l'extraction, un caillot de sang se forme dans le creux laissé par la dent, appelé alvéole. C'est lui qui protège l'os et lance la cicatrisation. Tout l'enjeu des premières heures est de ne pas le déloger.",
+          "Mordez la compresse posée au cabinet pendant 30 minutes, sans la retirer pour vérifier. Un peu de sang mêlé à la salive reste normal le premier jour."
+        ]
+      },
+      {
+        "h": "Le jour même : quatre gestes à éviter",
+        "p": [
+          "Chacun de ces gestes fragilise le caillot.",
+          "Vous pouvez brosser vos autres dents le soir même, en douceur et sans toucher la zone opérée."
+        ]
+      },
+      {
+        "h": "Gonflement et douleur : ce qui est normal",
+        "p": [
+          "Un gonflement de la joue est fréquent, surtout après l'extraction d'une <a href=\"/soins/dents-de-sagesse.html\">dent de sagesse</a>. Il est au plus fort à 48 heures, puis il diminue en trois à cinq jours.",
+          "Le premier jour, appliquez du froid sur la joue par intermittence : cela limite le gonflement. Contre la douleur, si une ordonnance vous a été remise, prenez les médicaments prescrits en respectant les doses indiquées.",
+          "La gencive se referme en une à deux semaines. L'os, lui, se reconstruit sur plusieurs mois."
+        ]
+      },
+      {
+        "h": "Les signes qui doivent vous faire appeler",
+        "p": [
+          "La plupart des suites sont simples. Certains signes demandent pourtant un avis rapide.",
+          "Une douleur qui augmente au lieu de diminuer, deux à quatre jours après l'extraction, peut signaler une alvéolite : le caillot a disparu et l'os n'est plus protégé. Elle se traite chez le dentiste.",
+          "Un saignement qui continue après avoir mordu une compresse pendant 20 minutes, un gonflement important du visage, de la fièvre ou une difficulté à avaler : appelez le cabinet au <a href=\"tel:+33442098944\">04 42 09 89 44</a>, du lundi au samedi. Les <a href=\"/soins/urgences-dentaires.html\">urgences dentaires</a> y sont reçues.",
+          "En dehors des horaires d'ouverture, contactez le service d'urgence dentaire de garde des Bouches-du-Rhône. En cas d'urgence vitale, par exemple une difficulté à respirer, composez le 15."
+        ]
+      },
+      {
+        "h": "Le contrôle une semaine après",
+        "p": [
+          "Au cabinet, un contrôle de cicatrisation est prévu une semaine après l'extraction. Les points sont retirés à ce moment si nécessaire.",
+          "C'est aussi le moment de reparler du remplacement de la dent. Une dent de sagesse ne se remplace pas. Pour les autres dents, le remplacement est conseillé dans la grande majorité des cas : implant, bridge ou appareil se discutent selon l'emplacement, l'os disponible et votre budget."
+        ]
+      }
+    ],
+    "conseil": "Tant que l'anesthésie fait effet, ne mangez pas : vous pourriez vous mordre la joue ou la langue sans le sentir. Attendez le retour complet des sensations.",
+    "liste": [
+      "<strong>Cracher ou rincer fort</strong> : pas de rinçage énergique pendant 24 heures.",
+      "<strong>Fumer</strong> : le tabac ralentit la cicatrisation et favorise l'alvéolite.",
+      "<strong>Boire chaud</strong> : la chaleur peut relancer le saignement. Préférez le tiède ou le froid.",
+      "<strong>Mâcher du côté opéré</strong> : choisissez une alimentation tiède et molle."
+    ],
+    "apres": 1,
+    "appel": ["Une question après votre extraction ?", "Le cabinet vous répond au 04 42 09 89 44, du lundi au samedi."]
+  }
+]
