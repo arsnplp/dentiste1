@@ -1,0 +1,112 @@
+/* Pages d'article du blog. Chargée seulement par les pages blog-<slug>.html.
+   Reprend les couleurs et les polices de style.css, ne modifie aucune autre page. */
+
+.article {
+  background: var(--c-paper);
+  padding: clamp(40px, 7vh, 84px) var(--gutter) clamp(56px, 9vh, 110px);
+}
+.article__tete,
+.article__corps {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.article__titre {
+  font-family: var(--f-title);
+  font-size: clamp(32px, 4vw, 54px);
+  line-height: 1.12;
+  font-weight: 500;
+  margin: 0 0 24px;
+}
+.article__intro {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--c-ink);
+}
+.article__image {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: clamp(30px, 5vh, 54px) auto 0;
+}
+.article__corps {
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: var(--c-ink-soft);
+}
+.article__corps h2 {
+  font-family: var(--f-title);
+  font-size: clamp(25px, 2.6vw, 34px);
+  line-height: 1.2;
+  font-weight: 500;
+  color: var(--c-ink);
+  margin: clamp(38px, 6vh, 60px) 0 16px;
+}
+.article__corps p { margin: 0 0 18px; }
+.article__corps strong { font-weight: 500; color: var(--c-ink); }
+.article a:not(.btn) {
+  color: var(--c-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article a:not(.btn):hover { color: var(--c-ink); }
+
+.article__liste {
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+.article__liste li {
+  position: relative;
+  padding: 0 0 0 22px;
+  margin: 0 0 10px;
+}
+.article__liste li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .78em;
+  width: 10px;
+  height: 1px;
+  background: var(--c-accent-dk);
+}
+
+.article__conseil {
+  margin: 30px 0 8px;
+  padding: 24px 28px;
+  border-left: 2px solid var(--c-accent);
+  background: #faf6ee;
+}
+.article__conseil p { margin: 0; color: var(--c-ink); }
+.article__conseil-titre,
+.article__appel-titre {
+  font-family: var(--f-title);
+  font-size: 23px;
+  line-height: 1.28;
+  font-weight: 500;
+  color: var(--c-ink);
+}
+.article__conseil .article__conseil-titre { margin: 0 0 8px; }
+
+.article__appel {
+  margin: clamp(40px, 6vh, 64px) 0 0;
+  padding: 30px 28px;
+  border: 1px solid var(--c-line);
+  text-align: center;
+}
+.article__appel p { margin: 0 0 10px; }
+.article__appel .article__appel-liens { margin: 20px 0 0; }
+.article__retour {
+  margin: 34px 0 0;
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.article__aussi {
+  font-family: var(--f-title);
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 500;
+  margin: 0 0 clamp(24px, 4vh, 40px);
+}
