@@ -56,6 +56,76 @@
       "<strong>Mâcher du côté opéré</strong> : choisissez une alimentation tiède et molle."
     ],
     "apres": 1,
-    "appel": ["Une question après votre extraction ?", "Le cabinet vous répond au 04 42 09 89 44, du lundi au samedi."]
+    "appel": [
+      "Une question après votre extraction ?",
+      "Le cabinet vous répond au 04 42 09 89 44, du lundi au samedi."
+    ]
+  },
+  {
+    "slug": "carie-dent-de-lait-faut-il-la-soigner",
+    "date": "2027-01-15",
+    "cat": "Enfants",
+    "titre": "Carie sur une dent de lait : faut-il vraiment la soigner ?",
+    "title": "Carie sur une dent de lait : que faire ? | Lumi, Vitrolles",
+    "description": "Une dent de lait cariée se soigne, même si elle doit tomber. Les signes, le soin, la prise en charge. Prenez rendez-vous au Cabinet Dentaire Lumi, à Vitrolles.",
+    "resume": "« Elle va tomber, pourquoi la soigner ? » Parce qu'une carie de lait peut s'infecter et abîmer la dent définitive qui pousse juste en dessous.",
+    "intro": "Oui, une carie sur une dent de lait se soigne, même si la dent doit tomber un jour. Laissée en place, la carie avance et peut toucher la dent définitive qui se prépare en dessous. Au Cabinet Dentaire Lumi, à Vitrolles, le Dr Laura Azamoum reçoit les enfants dès leurs premières dents. Cet article ne remplace pas l'examen de votre enfant.",
+    "parties": [
+      {
+        "h": "Pourquoi soigner une dent qui va tomber",
+        "p": [
+          "Une dent de lait permet à l'enfant de mâcher correctement et elle guide la sortie de la dent définitive.",
+          "Une carie qui n'est pas soignée continue d'avancer. La dent peut s'infecter, et l'infection peut atteindre le germe de la dent définitive, situé juste en dessous. Les conséquences possibles sont durables : des taches sur la future dent, une forme anormale ou une mauvaise position dans la mâchoire.",
+          "Une dent de lait perdue trop tôt pose un autre problème : la dent définitive manque ensuite de place pour sortir."
+        ]
+      },
+      {
+        "h": "Les signes à regarder chez votre enfant",
+        "p": [
+          "Un enfant ne dit pas toujours qu'il a mal. Deux signes doivent vous amener à consulter.",
+          "Ces signes ne suffisent pas à poser un diagnostic. Seul un examen au cabinet, complété si besoin d'une radiographie, permet de savoir s'il s'agit d'une carie. Le détail du soin figure sur la page <a href=\"/soins/traitement-carie.html\">traitement des caries</a>."
+        ]
+      },
+      {
+        "h": "Comment se passe le soin au cabinet",
+        "p": [
+          "Le premier rendez-vous est volontairement simple : l'enfant découvre le fauteuil, ses dents sont comptées, le brossage est revu avec lui. Aucun soin n'est réalisé en force.",
+          "Si une carie doit être traitée, la séance est courte. Chaque étape est annoncée avec des mots adaptés à son âge. L'anesthésie locale, quand elle est nécessaire, lui est expliquée avant.",
+          "Les parents repartent avec des consignes d'hygiène et d'alimentation. Tout le déroulé est décrit sur la page <a href=\"/soins/soins-enfants.html\">soins des enfants</a>."
+        ]
+      },
+      {
+        "h": "Ce que vous payez",
+        "p": [
+          "Le cabinet est conventionné. La consultation dentaire courante est à 23 €. Les soins de l'enfant sont remboursés comme ceux de l'adulte, sur la base des tarifs de l'Assurance Maladie, puis complétés par votre mutuelle selon votre contrat.",
+          "De 3 à 24 ans, le programme « M'T dents tous les ans ! » de l'Assurance Maladie prévoit un examen de prévention chaque année, sans avance de frais. Les soins jugés nécessaires lors de cet examen sont pris en charge de la même façon s'ils sont réalisés dans les six mois. C'est le cas du traitement d'une carie. Certains actes n'en font pas partie, dont les prothèses et l'orthodontie. En prenant rendez-vous chez un dentiste, précisez qu'il s'agit de « M'T dents ». Venez avec la carte Vitale et la carte de mutuelle."
+        ]
+      },
+      {
+        "h": "Éviter la carie suivante",
+        "p": [
+          "Chez le tout-petit, les caries viennent de contacts longs et répétés avec des liquides sucrés. L'exemple courant est le biberon tété pendant la journée ou la nuit. Pour le coucher, l'Union française pour la santé bucco-dentaire (UFSBD) conseille de préférer l'eau. Si votre enfant boit autre chose, brossez-lui les dents juste après.",
+          "Côté brossage, l'UFSBD recommande de brosser deux fois par jour, pendant deux minutes. Un adulte brosse les dents de l'enfant jusqu'à 5 ans, puis surveille le brossage jusqu'à 7 ou 8 ans.",
+          "Au cabinet, la prévention complète le brossage : application de vernis fluoré et scellement des sillons des molaires définitives, un geste indolore."
+        ]
+      },
+      {
+        "h": "Quand consulter sans attendre",
+        "p": [
+          "Une joue gonflée chez l'enfant ne doit pas attendre le prochain contrôle. Appelez le cabinet au <a href=\"tel:+33442098944\">04 42 09 89 44</a>, du lundi au samedi : les <a href=\"/soins/urgences-dentaires.html\">urgences dentaires</a> y sont reçues.",
+          "En dehors des horaires d'ouverture, contactez le service d'urgence dentaire de garde des Bouches-du-Rhône. En cas d'urgence vitale, par exemple une difficulté à respirer, composez le 15."
+        ]
+      }
+    ],
+    "conseil": "Avant la visite, restez neutre. Évitez les mots « piqûre », « mal » ou « peur », même pour rassurer. Présentez le rendez-vous comme un contrôle pour compter les dents.",
+    "liste": [
+      "<strong>Une tache blanche ou brune</strong> sur une dent de lait.",
+      "<strong>Une plainte en mangeant</strong> du sucré ou du froid."
+    ],
+    "apres": 1,
+    "appel": [
+      "Un doute sur une dent de votre enfant ?",
+      "Le cabinet vous reçoit à Vitrolles du lundi au samedi. Téléphone : 04 42 09 89 44."
+    ]
   }
 ]
